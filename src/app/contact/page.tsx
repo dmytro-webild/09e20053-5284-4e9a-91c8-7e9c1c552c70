@@ -32,6 +32,7 @@ export default function ContactPage() {
           <ContactText
             text="Get in touch! I am based in Malaysia. You can reach me at +60164412488 or via email at zm.ongkmz@gmail.com."
             background={{ variant: "plain" }}
+            useInvertedBackground={false}
           />
         </div>
       </ReactLenis>
