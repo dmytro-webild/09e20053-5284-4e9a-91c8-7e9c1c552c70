@@ -22,7 +22,7 @@ export default function LandingPage() {
       <ReactLenis root>
         <div id="nav" data-section="nav">
             <NavbarStyleApple
-                navItems={[{ name: "Home", id: "/" }]}
+                navItems={[{ name: "Home", id: "/" }, { name: "Pricing", id: "/pricing" }, { name: "Portfolio", id: "/portfolio" }, { name: "Contact", id: "/contact" }, { name: "About", id: "/about" }]}
                 brandName="WebBuild Agency"
             />
         </div>
@@ -32,9 +32,7 @@ export default function LandingPage() {
                 background={{ variant: "gradient-bars" }}
                 title="Build Your Digital Presence with Expert Web Solutions"
                 description="Professional web design and development services that help your business stand out and convert visitors into loyal customers."
-                buttons={[{ text: "Contact Me", href: "/contact" }]}
-                imageSrc="http://img.b2bpic.net/free-photo/programmer-typing-computer-fix-software-vulnerabilities-close-up_482257-116542.jpg"
-                mediaAnimation="slide-up"
+                buttons={[{ text: "Contact Me", href: "/contact" }]} 
             />
         </div>
       </ReactLenis>
