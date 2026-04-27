@@ -36,13 +36,16 @@ export default function PricingPage() {
                 textboxLayout="default"
                 plans={[
                     {
-                        id: "setup",                        title: "Setup Fee (5 Pages)",                        price: "RM899",                        period: "One-time",                        features: ["Professional design", "Fully responsive", "Contact form setup"]
+                        id: "setup",                        title: "Setup Fee (5 Pages)",                        price: "RM899",                        period: "One-time",                        features: ["Professional design", "Fully responsive", "Contact form setup"],
+                        button: { text: "Get Started" }
                     },
                     {
-                        id: "additional",                        title: "Additional Page",                        price: "RM120",                        period: "Per page",                        features: ["Custom design integration", "Consistent layout"]
+                        id: "additional",                        title: "Additional Page",                        price: "RM120",                        period: "Per page",                        features: ["Custom design integration", "Consistent layout"],
+                        button: { text: "Get Started" }
                     },
                     {
-                        id: "maintenance",                        title: "Monthly Maintenance",                        price: "RM99",                        period: "Monthly",                        features: ["Hosting included", "Bug fixes", "Minor content updates"]
+                        id: "maintenance",                        title: "Monthly Maintenance",                        price: "RM99",                        period: "Monthly",                        features: ["Hosting included", "Bug fixes", "Minor content updates"],
+                        button: { text: "Get Started" }
                     }
                 ]}
             />
