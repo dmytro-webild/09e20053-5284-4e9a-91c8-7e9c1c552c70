@@ -25,7 +25,7 @@ export default function PricingPage() {
         <div id="nav" data-section="nav">
           <NavbarStyleApple
             navItems={navItems}
-            brandName="WebBuild Agency"
+            brandName="ADWeb Agency"
           />
         </div>
         <div id="pricing" data-section="pricing">
