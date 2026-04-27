@@ -3,8 +3,8 @@
 import { ThemeProvider } from "@/providers/themeProvider/ThemeProvider";
 import ReactLenis from "lenis/react";
 import NavbarStyleApple from '@/components/navbar/NavbarStyleApple/NavbarStyleApple';
-import MetricCardFourteen from '@/components/sections/metrics/MetricCardFourteen';
-import { Award, Target, Users } from 'lucide-react';
+import SplitAbout from '@/components/sections/about/SplitAbout';
+import { Rocket } from 'lucide-react';
 
 const navItems = [{ name: "Home", id: "/" }, { name: "Portfolio", id: "/portfolio" }, { name: "Pricing", id: "/pricing" }, { name: "Contact", id: "/contact" }];
 
@@ -30,16 +30,16 @@ export default function AboutPage() {
             />
         </div>
         <div id="about" data-section="about">
-          <MetricCardFourteen 
-            title="Empowering Small Businesses"
-            tag="About Us"
-            metrics={[
-              { id: "1", value: "15+", description: "Awards Won" },
-              { id: "2", value: "100+", description: "Projects Completed" },
-              { id: "3", value: "80+", description: "Happy Clients" }
-            ]}
-            metricsAnimation="slide-up"
-            useInvertedBackground={false}
+          <SplitAbout 
+            title="Helping Small Businesses Succeed Online"
+            tag="Our Mission"
+            tagIcon={Rocket}
+            description="At ADWeb Agency, we understand the unique challenges faced by small businesses. We are dedicated to providing high-performance, professional, and aesthetic web solutions that allow small business owners to establish a strong, trustworthy digital presence. Our mission is to transform your vision into a reality, ensuring your business grows through innovative technology and expert design."
+            imageSrc="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?q=80&w=2340&auto=format&fit=crop"
+            imageAlt="Professional team working on web development projects"
+            textboxLayout="split"
+            imagePosition="right"
+            mediaAnimation="slide-up"
           />
         </div>
       </ReactLenis>
