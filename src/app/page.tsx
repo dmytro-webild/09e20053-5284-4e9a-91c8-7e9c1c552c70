@@ -39,6 +39,7 @@ export default function LandingPage() {
         { name: "Testimonials", id: "/#testimonials" },
         { name: "Pricing", id: "/#pricing" },
         { name: "Contact", id: "/contact" },
+        { name: "Portfolio", id: "/portfolio" },
       ]}
       brandName="WebBuild Agency"
     />
@@ -104,7 +105,7 @@ export default function LandingPage() {
       <FooterLogoEmphasis
       columns={[
         { items: [{ label: "About", href: "/about" }, { label: "Services", href: "/#services" }] },
-        { items: [{ label: "Pricing", href: "/#pricing" }, { label: "Contact", href: "/contact" }] },
+        { items: [{ label: "Pricing", href: "/#pricing" }, { label: "Contact", href: "/contact" }, { label: "Portfolio", href: "/portfolio" }] },
       ]}
       logoText="WebBuild"
     />
