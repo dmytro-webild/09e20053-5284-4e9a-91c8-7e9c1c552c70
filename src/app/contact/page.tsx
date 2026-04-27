@@ -3,6 +3,7 @@
 import { ThemeProvider } from "@/providers/themeProvider/ThemeProvider";
 import ReactLenis from "lenis/react";
 import NavbarStyleApple from '@/components/navbar/NavbarStyleApple/NavbarStyleApple';
+import ContactText from '@/components/sections/contact/ContactText';
 
 const navItems = [{ name: "Home", id: "/" }, { name: "Portfolio", id: "/portfolio" }, { name: "Pricing", id: "/pricing" }, { name: "Contact", id: "/contact" }];
 
@@ -27,9 +28,11 @@ export default function ContactPage() {
             brandName="WebBuild Agency"
           />
         </div>
-        <div className="flex flex-col items-center justify-center min-h-[60vh]">
-            <h1 className="text-4xl">Ending Soon</h1>
-            <p>Thanks for visiting! Looking forward to working with you.</p>
+        <div id="contact" data-section="contact">
+          <ContactText
+            text="Get in touch! I am based in Malaysia. You can reach me at +60164412488 or via email at zm.ongkmz@gmail.com."
+            background={{ variant: "plain" }}
+          />
         </div>
       </ReactLenis>
     </ThemeProvider>
