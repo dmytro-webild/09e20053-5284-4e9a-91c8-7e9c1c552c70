@@ -45,7 +45,7 @@ export default function ContactPage() {
                 <img 
                     src="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3Cve7pcOfGPvroKBidiZzxUZFtI/uploaded-1777305087861-s6hmfgwg.jpg" 
                     alt="WhatsApp QR Code" 
-                    className="w-48 h-48 border-4 border-foreground/10 rounded-xl object-cover object-center"
+                    className="w-48 h-48 border-4 border-foreground/10 rounded-xl object-contain"
                 />
             </div>
           </div>
