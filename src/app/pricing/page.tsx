@@ -3,8 +3,8 @@
 import { ThemeProvider } from "@/providers/themeProvider/ThemeProvider";
 import ReactLenis from "lenis/react";
 import NavbarLayoutFloatingOverlay from '@/components/navbar/NavbarLayoutFloatingOverlay/NavbarLayoutFloatingOverlay';
-import PricingCardEight from '@/components/sections/pricing/PricingCardEight';
 import FooterLogoEmphasis from '@/components/sections/footer/FooterLogoEmphasis';
+import PricingCardEight from '@/components/sections/pricing/PricingCardEight';
 
 export default function PricingPage() {
   return (
@@ -31,7 +31,6 @@ export default function PricingPage() {
               { name: "Testimonials", id: "/#testimonials" },
               { name: "Pricing", id: "/pricing" },
               { name: "Contact", id: "/contact" },
-              { name: "Portfolio", id: "/portfolio" },
             ]}
             brandName="WebBuild Agency"
           />
@@ -44,20 +43,20 @@ export default function PricingPage() {
             useInvertedBackground={false}
             plans={[
               {
-                id: "setup",                badge: "Basic",                price: "RM899",                subtitle: "5-page setup fee",                buttons: [{ text: "Get Started", href: "/contact" }],
-                features: ["Up to 5 pages", "Professional design", "Fully responsive"]
+                id: "setup",                badge: "Setup",                price: "RM899",                subtitle: "Initial 5-page setup fee",                buttons: [],
+                features: ["Responsive Layout", "Mobile Optimization", "Content Upload", "SEO Setup", "Fast Performance"]
               },
               {
-                id: "additional",                badge: "Scale",                price: "RM120",                subtitle: "Per additional page",                buttons: [{ text: "Get Started", href: "/contact" }],
-                features: ["Expandable content", "Custom design integration", "Seamless navigation"]
+                id: "pages",                badge: "Additional",                price: "RM120",                subtitle: "Price per additional page",                buttons: [],
+                features: ["Custom Design", "Content Integration", "Speed Optimization"]
               },
               {
-                id: "maintenance",                badge: "Maintenance",                price: "RM99",                subtitle: "Monthly fee",                buttons: [{ text: "Get Started", href: "/contact" }],
-                features: ["Bug fixes", "Hosting included", "Minor support"]
+                id: "maintenance",                badge: "Ongoing",                price: "RM99",                subtitle: "Monthly maintenance fee",                buttons: [],
+                features: ["Security Updates", "Performance Monitoring", "Uptime Tracking", "Support"]
               }
             ]}
-            title="Flexible Pricing"
-            description="Choose the plan that fits your business needs."
+            title="Transparent Pricing"
+            description="Affordable and scalable web development services tailored for your needs."
           />
         </div>
 
@@ -65,7 +64,7 @@ export default function PricingPage() {
           <FooterLogoEmphasis
             columns={[
               { items: [{ label: "About", href: "/about" }, { label: "Services", href: "/#services" }] },
-              { items: [{ label: "Pricing", href: "/pricing" }, { label: "Contact", href: "/contact" }, { label: "Portfolio", href: "/portfolio" }] },
+              { items: [{ label: "Pricing", href: "/pricing" }, { label: "Contact", href: "/contact" }] },
             ]}
             logoText="WebBuild"
           />
