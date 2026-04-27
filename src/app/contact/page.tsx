@@ -34,8 +34,8 @@ export default function ContactPage() {
             title="ADWeb Agency"
             description="Reach out to us for professional web development services. We are available to help you build your digital presence."
             buttons={[
-                { text: "zm.ongkmz@gmail.com", href: "mailto:zm.ongkmz@gmail.com" },
-                { text: "+6016-441 2488", href: "tel:+60164412488" }
+                { text: "Email: zm.ongkmz@gmail.com", href: "mailto:zm.ongkmz@gmail.com" },
+                { text: "Contact: +6016-441 2488", href: "tel:+60164412488" }
             ]}
             background={{ variant: "plain" }}
             useInvertedBackground={false}
