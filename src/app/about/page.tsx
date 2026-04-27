@@ -31,7 +31,8 @@ export default function AboutPage() {
         </div>
         <div id="about" data-section="about">
           <AboutMetric 
-            title="Our Commitment to Excellence"
+            title="Empowering Small Businesses"
+            description="We provide tailored web development solutions designed to help local small businesses establish a powerful digital presence, attract more customers, and streamline growth in an increasingly online world."
             metrics={[
               { icon: Award, label: "Awards Won", value: "15+" },
               { icon: Target, label: "Projects Completed", value: "100+" },
