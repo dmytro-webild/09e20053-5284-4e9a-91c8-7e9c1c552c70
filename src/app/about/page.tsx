@@ -40,6 +40,11 @@ export default function AboutPage() {
             textboxLayout="split"
             imagePosition="right"
             mediaAnimation="slide-up"
+            bulletPoints={[
+              { title: "Expert Design", description: "High-performance, professional aesthetics for your business." },
+              { title: "High Performance", description: "Optimized web solutions to boost your digital presence." }
+            ]}
+            useInvertedBackground={false}
           />
         </div>
       </ReactLenis>
