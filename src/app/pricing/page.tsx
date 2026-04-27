@@ -39,17 +39,17 @@ export default function PricingPage() {
                 plans={[
                     {
                         id: "setup",                        tag: "Essential",                        tagIcon: Sparkles,
-                        price: "RM899",                        period: "One-time",                        description: "Perfect for startups needing a professional web presence quickly.",                        features: ["Professional 5-page design", "Fully responsive layout", "Contact form & SEO setup"],
+                        price: "RM899",                        period: "One-time",                        description: "Perfect for startups needing a professional web presence quickly.",                        featuresTitle: "What's included:",                        features: ["Professional 5-page design", "Fully responsive layout", "Contact form & SEO setup"],
                         button: { text: "Select Essential" }
                     },
                     {
                         id: "growth",                        tag: "Scale",                        tagIcon: Sparkles,
-                        price: "RM120",                        period: "Per page",                        description: "Expand your digital footprint with custom, scalable page modules.",                        features: ["Advanced custom design", "Interactive components", "Performance optimization"],
+                        price: "RM120",                        period: "Per page",                        description: "Expand your digital footprint with custom, scalable page modules.",                        featuresTitle: "What's included:",                        features: ["Advanced custom design", "Interactive components", "Performance optimization"],
                         button: { text: "Select Scale" }
                     },
                     {
                         id: "maintenance",                        tag: "Support",                        tagIcon: Sparkles,
-                        price: "RM99",                        period: "Monthly",                        description: "Comprehensive management and security to keep your site performing.",                        features: ["Managed cloud hosting", "Regular security audits", "Priority content updates"],
+                        price: "RM99",                        period: "Monthly",                        description: "Comprehensive management and security to keep your site performing.",                        featuresTitle: "What's included:",                        features: ["Managed cloud hosting", "Regular security audits", "Priority content updates"],
                         button: { text: "Select Support" }
                     }
                 ]}
