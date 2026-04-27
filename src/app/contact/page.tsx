@@ -33,13 +33,14 @@ export default function ContactPage() {
             tag="Contact Us"
             title="Let's Build Something Great"
             description="Ready to start your next project? Get in touch with our team for professional web development consultation and services."
-            buttons={[
-                { text: "Email Us", href: "mailto:zm.ongkmz@gmail.com" },
-                { text: "Call Us", href: "tel:+60164412488" }
-            ]}
+            buttons={[]}
             background={{ variant: "sparkles-gradient" }}
             useInvertedBackground={false}
           />
+          <div className="flex flex-col items-center justify-center py-10 gap-2">
+            <p className="text-lg font-medium">Email: zm.ongkmz@gmail.com</p>
+            <p className="text-lg font-medium">Phone: +6016-4412488</p>
+          </div>
         </div>
       </ReactLenis>
     </ThemeProvider>
