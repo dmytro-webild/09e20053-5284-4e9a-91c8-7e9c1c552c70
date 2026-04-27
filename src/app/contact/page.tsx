@@ -2,7 +2,7 @@
 
 import { ThemeProvider } from "@/providers/themeProvider/ThemeProvider";
 import ReactLenis from "lenis/react";
-import ContactSplitForm from '@/components/sections/contact/ContactSplitForm';
+import ContactSplit from '@/components/sections/contact/ContactSplit';
 import FooterLogoEmphasis from '@/components/sections/footer/FooterLogoEmphasis';
 import NavbarLayoutFloatingOverlay from '@/components/navbar/NavbarLayoutFloatingOverlay/NavbarLayoutFloatingOverlay';
 
@@ -38,14 +38,12 @@ export default function ContactPage() {
         </div>
 
         <div id="contact" data-section="contact">
-          <ContactSplitForm
+          <ContactSplit
+            tag="Contact"
             title="Get in Touch"
             description="Ready to start your next project? Fill out the form below and let's build something amazing together."
-            inputs={[
-              { name: "name", type: "text", placeholder: "Your Name", required: true },
-              { name: "email", type: "email", placeholder: "Your Email", required: true }
-            ]}
-            textarea={{ name: "message", placeholder: "How can I help you?" }}
+            useInvertedBackground={false}
+            mediaAnimation="slide-up"
             buttonText="Send Message"
           />
         </div>
