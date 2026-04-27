@@ -3,7 +3,7 @@
 import { ThemeProvider } from "@/providers/themeProvider/ThemeProvider";
 import ReactLenis from "lenis/react";
 import NavbarStyleApple from '@/components/navbar/NavbarStyleApple/NavbarStyleApple';
-import AboutMetric from '@/components/sections/about/AboutMetric';
+import MetricCardFourteen from '@/components/sections/metrics/MetricCardFourteen';
 import { Award, Target, Users } from 'lucide-react';
 
 const navItems = [{ name: "Home", id: "/" }, { name: "Portfolio", id: "/portfolio" }, { name: "Pricing", id: "/pricing" }, { name: "Contact", id: "/contact" }];
@@ -30,13 +30,13 @@ export default function AboutPage() {
             />
         </div>
         <div id="about" data-section="about">
-          <AboutMetric 
+          <MetricCardFourteen 
             title="Empowering Small Businesses"
-            description="We provide tailored web development solutions designed to help local small businesses establish a powerful digital presence, attract more customers, and streamline growth in an increasingly online world."
+            tag="About Us"
             metrics={[
-              { icon: Award, label: "Awards Won", value: "15+" },
-              { icon: Target, label: "Projects Completed", value: "100+" },
-              { icon: Users, label: "Happy Clients", value: "80+" }
+              { id: "1", value: "15+", description: "Awards Won" },
+              { id: "2", value: "100+", description: "Projects Completed" },
+              { id: "3", value: "80+", description: "Happy Clients" }
             ]}
             metricsAnimation="slide-up"
             useInvertedBackground={false}
