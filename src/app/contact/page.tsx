@@ -3,7 +3,7 @@
 import { ThemeProvider } from "@/providers/themeProvider/ThemeProvider";
 import ReactLenis from "lenis/react";
 import NavbarStyleApple from '@/components/navbar/NavbarStyleApple/NavbarStyleApple';
-import ContactText from '@/components/sections/contact/ContactText';
+import ContactSplit from '@/components/sections/contact/ContactSplit';
 
 const navItems = [{ name: "Home", id: "/" }, { name: "Portfolio", id: "/portfolio" }, { name: "Pricing", id: "/pricing" }, { name: "Contact", id: "/contact" }];
 
@@ -25,12 +25,14 @@ export default function ContactPage() {
         <div id="nav" data-section="nav">
           <NavbarStyleApple
             navItems={navItems}
-            brandName="WebBuild Agency"
+            brandName="ADWeb Agency"
           />
         </div>
         <div id="contact" data-section="contact">
-          <ContactText
-            text="Get in touch! I am based in Malaysia. You can reach me at +60164412488 or via email at zm.ongkmz@gmail.com."
+          <ContactSplit
+            tag="Get In Touch"
+            title="Contact Our Team"
+            description="Ready to build your digital presence? We are based in Malaysia and ready to help. Reach out to discuss your project today."
             background={{ variant: "plain" }}
             useInvertedBackground={false}
           />

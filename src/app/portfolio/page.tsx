@@ -25,7 +25,7 @@ export default function PortfolioPage() {
         <div id="nav" data-section="nav">
           <NavbarStyleApple
             navItems={navItems}
-            brandName="WebBuild Agency"
+            brandName="ADWeb Agency"
           />
         </div>
         <div className="flex flex-col items-center justify-center min-h-[60vh] gap-6 p-8">

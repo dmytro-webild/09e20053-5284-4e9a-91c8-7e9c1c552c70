@@ -25,7 +25,7 @@ export default function LandingPage() {
         <div id="nav" data-section="nav">
             <NavbarStyleApple
                 navItems={navItems}
-                brandName="WebBuild Agency"
+                brandName="ADWeb Agency"
             />
         </div>
 

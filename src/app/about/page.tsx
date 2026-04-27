@@ -21,7 +21,7 @@ export default function AboutPage() {
       <ReactLenis root>
         <NavbarStyleApple
             navItems={[{ name: "Home", id: "/" }]}
-            brandName="WebBuild Agency"
+            brandName="ADWeb Agency"
         />
       </ReactLenis>
     </ThemeProvider>
