@@ -45,6 +45,7 @@ export default function ContactPage() {
             useInvertedBackground={false}
             mediaAnimation="slide-up"
             buttonText="Send Message"
+            background={{ variant: "plain" }}
           />
         </div>
 
