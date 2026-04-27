@@ -43,7 +43,7 @@ export default function ContactPage() {
             <div className="flex flex-col items-center gap-3">
                 <p className="text-sm font-semibold text-foreground/80">Scan to chat on WhatsApp:</p>
                 <img 
-                    src="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3Cve7pcOfGPvroKBidiZzxUZFtI/uploaded-1777305087861-s6hmfgwg.jpg" 
+                    src="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3Cve7pcOfGPvroKBidiZzxUZFtI/uploaded-1777305798132-47t461w5.png" 
                     alt="WhatsApp QR Code" 
                     className="w-48 h-48 border-4 border-foreground/10 rounded-xl object-contain"
                 />
