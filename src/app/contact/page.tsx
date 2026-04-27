@@ -31,13 +31,13 @@ export default function ContactPage() {
         <div id="contact" data-section="contact">
           <ContactCTA
             tag="Contact Us"
-            title="ADWeb Agency"
-            description="Reach out to us for professional web development services. We are available to help you build your digital presence."
+            title="Let's Build Something Great"
+            description="Ready to start your next project? Get in touch with our team for professional web development consultation and services."
             buttons={[
-                { text: "Email: zm.ongkmz@gmail.com", href: "mailto:zm.ongkmz@gmail.com" },
-                { text: "Contact: +6016-441 2488", href: "tel:+60164412488" }
+                { text: "Email Us", href: "mailto:zm.ongkmz@gmail.com" },
+                { text: "Call Us", href: "tel:+60164412488" }
             ]}
-            background={{ variant: "plain" }}
+            background={{ variant: "sparkles-gradient" }}
             useInvertedBackground={false}
           />
         </div>
