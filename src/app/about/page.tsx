@@ -2,8 +2,7 @@
 
 import { ThemeProvider } from "@/providers/themeProvider/ThemeProvider";
 import ReactLenis from "lenis/react";
-import NavbarLayoutFloatingOverlay from '@/components/navbar/NavbarLayoutFloatingOverlay/NavbarLayoutFloatingOverlay';
-import FooterLogoEmphasis from '@/components/sections/footer/FooterLogoEmphasis';
+import NavbarStyleApple from '@/components/navbar/NavbarStyleApple/NavbarStyleApple';
 
 export default function AboutPage() {
   return (
@@ -20,11 +19,10 @@ export default function AboutPage() {
       headingFontWeight="normal"
     >
       <ReactLenis root>
-        <NavbarLayoutFloatingOverlay
-            navItems={[{ name: "Home", id: "/" }, { name: "About", id: "/about" }, { name: "Contact", id: "/contact" }]} 
+        <NavbarStyleApple
+            navItems={[{ name: "Home", id: "/" }]}
             brandName="WebBuild Agency"
         />
-        <FooterLogoEmphasis logoText="WebBuild" columns={[{ items: [{ label: "Home", href: "/" }]}]} />
       </ReactLenis>
     </ThemeProvider>
   );
