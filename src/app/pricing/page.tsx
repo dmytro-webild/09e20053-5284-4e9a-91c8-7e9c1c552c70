@@ -3,7 +3,8 @@
 import { ThemeProvider } from "@/providers/themeProvider/ThemeProvider";
 import ReactLenis from "lenis/react";
 import NavbarStyleApple from '@/components/navbar/NavbarStyleApple/NavbarStyleApple';
-import PricingCardNine from '@/components/sections/pricing/PricingCardNine';
+import PricingCardFive from '@/components/sections/pricing/PricingCardFive';
+import { Sparkles } from 'lucide-react';
 
 const navItems = [{ name: "Home", id: "/" }, { name: "Portfolio", id: "/portfolio" }, { name: "Pricing", id: "/pricing" }, { name: "Contact", id: "/contact" }];
 
@@ -29,24 +30,27 @@ export default function PricingPage() {
           />
         </div>
         <div id="pricing" data-section="pricing">
-            <PricingCardNine
-                title="Transparent Pricing"
-                description="Clear rates for your project needs."
-                animationType="slide-up"
+            <PricingCardFive
+                title="Transparent Pricing Packages"
+                description="Affordable, high-quality solutions tailored for your business growth."
+                animationType="blur-reveal"
                 textboxLayout="default"
                 useInvertedBackground={false}
                 plans={[
                     {
-                        id: "setup",                        title: "Setup Fee (5 Pages)",                        price: "RM899",                        period: "One-time",                        features: ["Professional design", "Fully responsive", "Contact form setup"],
-                        button: { text: "Get Started" }
+                        id: "setup",                        tag: "Essential",                        tagIcon: Sparkles,
+                        price: "RM899",                        period: "One-time",                        description: "Perfect for startups needing a professional web presence quickly.",                        features: ["Professional 5-page design", "Fully responsive layout", "Contact form & SEO setup"],
+                        button: { text: "Select Essential" }
                     },
                     {
-                        id: "additional",                        title: "Additional Page",                        price: "RM120",                        period: "Per page",                        features: ["Custom design integration", "Consistent layout"],
-                        button: { text: "Get Started" }
+                        id: "growth",                        tag: "Scale",                        tagIcon: Sparkles,
+                        price: "RM120",                        period: "Per page",                        description: "Expand your digital footprint with custom, scalable page modules.",                        features: ["Advanced custom design", "Interactive components", "Performance optimization"],
+                        button: { text: "Select Scale" }
                     },
                     {
-                        id: "maintenance",                        title: "Monthly Maintenance",                        price: "RM99",                        period: "Monthly",                        features: ["Hosting included", "Bug fixes", "Minor content updates"],
-                        button: { text: "Get Started" }
+                        id: "maintenance",                        tag: "Support",                        tagIcon: Sparkles,
+                        price: "RM99",                        period: "Monthly",                        description: "Comprehensive management and security to keep your site performing.",                        features: ["Managed cloud hosting", "Regular security audits", "Priority content updates"],
+                        button: { text: "Select Support" }
                     }
                 ]}
             />
