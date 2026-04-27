@@ -5,6 +5,8 @@ import ReactLenis from "lenis/react";
 import NavbarStyleApple from '@/components/navbar/NavbarStyleApple/NavbarStyleApple';
 import HeroBillboard from '@/components/sections/hero/HeroBillboard';
 
+const navItems = [{ name: "Home", id: "/" }, { name: "Portfolio", id: "/portfolio" }, { name: "Pricing", id: "/pricing" }, { name: "Contact", id: "/contact" }];
+
 export default function LandingPage() {
   return (
     <ThemeProvider
@@ -22,7 +24,7 @@ export default function LandingPage() {
       <ReactLenis root>
         <div id="nav" data-section="nav">
             <NavbarStyleApple
-                navItems={[{ name: "Home", id: "/" }, { name: "Pricing", id: "/pricing" }, { name: "Portfolio", id: "/portfolio" }, { name: "Contact", id: "/contact" }, { name: "About", id: "/about" }]}
+                navItems={navItems}
                 brandName="WebBuild Agency"
             />
         </div>
@@ -30,9 +32,9 @@ export default function LandingPage() {
         <div id="hero" data-section="hero">
             <HeroBillboard
                 background={{ variant: "gradient-bars" }}
-                title="Build Your Digital Presence with Expert Web Solutions"
-                description="Professional web design and development services that help your business stand out and convert visitors into loyal customers."
-                buttons={[{ text: "Contact Me", href: "/contact" }]} 
+                title="Hello, I'm a Developer"
+                description="I'm a 20-year-old Chinese developer with a few years of hands-on experience building clean, professional web solutions."
+                buttons={[{ text: "View Portfolio", href: "/portfolio" }]} 
             />
         </div>
       </ReactLenis>
