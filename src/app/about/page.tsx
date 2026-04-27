@@ -3,6 +3,8 @@
 import { ThemeProvider } from "@/providers/themeProvider/ThemeProvider";
 import ReactLenis from "lenis/react";
 import NavbarStyleApple from '@/components/navbar/NavbarStyleApple/NavbarStyleApple';
+import AboutMetric from '@/components/sections/about/AboutMetric';
+import { Award, Target, Users } from 'lucide-react';
 
 const navItems = [{ name: "Home", id: "/" }, { name: "Portfolio", id: "/portfolio" }, { name: "Pricing", id: "/pricing" }, { name: "Contact", id: "/contact" }];
 
@@ -26,6 +28,18 @@ export default function AboutPage() {
                 navItems={navItems}
                 brandName="ADWeb Agency"
             />
+        </div>
+        <div id="about" data-section="about">
+          <AboutMetric 
+            title="Our Commitment to Excellence"
+            metrics={[
+              { icon: Award, label: "Awards Won", value: "15+" },
+              { icon: Target, label: "Projects Completed", value: "100+" },
+              { icon: Users, label: "Happy Clients", value: "80+" }
+            ]}
+            metricsAnimation="slide-up"
+            useInvertedBackground={false}
+          />
         </div>
       </ReactLenis>
     </ThemeProvider>
