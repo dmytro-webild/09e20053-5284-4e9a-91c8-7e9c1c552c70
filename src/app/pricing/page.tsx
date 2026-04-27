@@ -34,6 +34,7 @@ export default function PricingPage() {
                 description="Clear rates for your project needs."
                 animationType="slide-up"
                 textboxLayout="default"
+                useInvertedBackground={false}
                 plans={[
                     {
                         id: "setup",                        title: "Setup Fee (5 Pages)",                        price: "RM899",                        period: "One-time",                        features: ["Professional design", "Fully responsive", "Contact form setup"],
