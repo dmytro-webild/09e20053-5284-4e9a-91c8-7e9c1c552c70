@@ -45,7 +45,7 @@ export default function ContactPage() {
               href="https://wa.me/60164412488" 
               target="_blank" 
               rel="noopener noreferrer"
-              className="flex items-center gap-2 px-6 py-3 bg-green-600 text-white rounded-full font-semibold hover:bg-green-700 transition-colors"
+              className="inline-flex items-center gap-2 px-6 py-3 bg-green-600 text-white rounded-full font-semibold hover:bg-green-700 transition-colors"
             >
               <MessageCircle size={20} />
               Chat on WhatsApp
